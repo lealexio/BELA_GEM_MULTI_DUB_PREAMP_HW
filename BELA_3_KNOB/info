@@ -1,0 +1,118 @@
+{
+  "uuid": "14e64fb3520aac34465bfdc6fb92fd84",
+  "path": "Offline/BELA_3_KNOB",
+  "name": "BELA_3_KNOB",
+  "content": "",
+  "created_at": "2026-07-13 11:36:20",
+  "updated_at": "2026-08-26 16:43:03",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "0423b8ab34e2c4c5367b51a21fcf25fb",
+      "title": "SHEET_SIZE_3",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "4c506fd7266e455eae9aa1451d1ae13f": 3,
+        "59511841fbc34d39a4d012ec52e2aeb5": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "HMT-XH2.54-ZZ5P",
+          1,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "CN1",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          3,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K,R3_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1784038683,
+      "createTime": 1783935381,
+      "histories": [],
+      "created_at": "2026-07-13 11:36:21",
+      "updated_at": "2026-07-14 16:18:03"
+    },
+    {
+      "uuid": "00220c0e546d69e25c92b7797b97420e",
+      "puuid": "14e64fb3520aac34465bfdc6fb92fd84",
+      "title": "PCB_BELA_3_KNOB",
+      "filename": "PCB_BELA_3_KNOB.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "6644ea5df7084c6ea3e5d6d8e80fc54e": 1,
+        "51c091d01e224588b35628761285554b": 3
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "HMT-XH2.54-ZZ5P",
+          1,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "CN1",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          3,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K,R3_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1787755383,
+      "createTime": 1784037108,
+      "histories": [],
+      "created_at": "2026-07-14 15:51:48",
+      "updated_at": "2026-08-26 16:43:03"
+    }
+  ],
+  "sort": [],
+  "title": "BELA_3_KNOB",
+  "foldername": "BELA_3_KNOB",
+  "schfilename": "BELA_3_KNOB.json",
+  "schfilemtime": 1784038683236
+}

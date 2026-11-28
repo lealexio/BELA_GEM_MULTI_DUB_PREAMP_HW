@@ -1,0 +1,2932 @@
+{
+  "uuid": "16858fc002a53f7d2877e98995829bbc",
+  "path": "Offline/BELA_V4_MAINBOARD",
+  "name": "BELA_V4_MAINBOARD",
+  "content": "",
+  "created_at": "2026-07-13 23:57:07",
+  "updated_at": "2026-11-18 17:56:06",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "862689ade82b819883e0615bdb92f96a",
+      "title": "SHEET_BELA_IO_MUX",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "71c54051c3ba454d8139acb35b90a6b5": 5,
+        "baa3fa3339ea4ebe8f10b337b5e02840": 3,
+        "59511841fbc34d39a4d012ec52e2aeb5": 2,
+        "c864c576b07e478791d8512c1c9ead5f": 4,
+        "eae2a35423634f6ea5dc54a4a2dd4771": 8,
+        "e117ab6a30df4f259c90fc067781937a": 8
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V_PWR,5V_PWR,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          12,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "100 nF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10uF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          12,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37,R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1792091272,
+      "createTime": 1790785234,
+      "histories": [],
+      "created_at": "2026-09-30 18:20:34",
+      "updated_at": "2026-10-15 21:07:52"
+    },
+    {
+      "uuid": "0c4bd3322dbf845fc4d160e4158926b7",
+      "title": "SHEET_BELA_INPUT",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "e9aef28a547e44f0bf60c307e1973d56": 40,
+        "e117ab6a30df4f259c90fc067781937a": 20,
+        "01fbb207b09d465e9e02af835066cbf8": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V_PWR,5V_PWR,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          13,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "10uF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          12,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37,R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1794152806,
+      "createTime": 1791307160,
+      "histories": [],
+      "created_at": "2026-10-06 19:19:20",
+      "updated_at": "2026-11-08 16:46:46"
+    },
+    {
+      "uuid": "fd3fb77cee5bb1dc559d3d740f669b8d",
+      "title": "SHEET_BELA_OUTPUT_UNBALANCED",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "e9aef28a547e44f0bf60c307e1973d56": 16,
+        "adc2b7143a9244abb46bcefce16379c1": 8,
+        "c9d75c6c3fbd423c89934c68799479e7": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V_PWR,5V_PWR,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          13,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "10uF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          12,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37,R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1794151558,
+      "createTime": 1791307167,
+      "histories": [],
+      "created_at": "2026-10-06 19:19:27",
+      "updated_at": "2026-11-08 16:25:58"
+    },
+    {
+      "uuid": "f2d9382b17316caf9bbb3f914485d6f9",
+      "title": "SHEET_BELA_SHIELD",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "82898397a4a44626901e13d216849c50": 1,
+        "11e00567a64746b08bbd66f7458a1eb8": 1,
+        "832dee1eea324bb3a49f2c3441c2c242": 2,
+        "b5a15774c6754a338495d1083f5acb68": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V,5V,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          13,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "10uF",
+          3,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46,C47,C48",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10Ω",
+          4,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          8,
+          "R_DIN0207_1/4W",
+          "R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1795020831,
+      "createTime": 1791307222,
+      "histories": [],
+      "created_at": "2026-10-06 19:20:22",
+      "updated_at": "2026-11-18 17:53:51"
+    },
+    {
+      "uuid": "e9d5cfdfbc6e636b000ea22b8442c0e9",
+      "title": "SHEET_BELA_OUTPUT_BALANCED",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "e117ab6a30df4f259c90fc067781937a": 6,
+        "144c22476d3841b5a67b3a2322ff4e66": 2,
+        "e9aef28a547e44f0bf60c307e1973d56": 8,
+        "a8061912a1504bf9b12c9c41e2c59030": 8,
+        "adc2b7143a9244abb46bcefce16379c1": 4,
+        "8c38a05cfb5e4a5cab515f191c7d8df8": 1,
+        "75b2504927cc43bfaf2b6a2a27e83acb": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V,5V,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          13,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "10uF",
+          3,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46,C47,C48",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10Ω",
+          4,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          8,
+          "R_DIN0207_1/4W",
+          "R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1794299464,
+      "createTime": 1791820783,
+      "histories": [],
+      "created_at": "2026-10-12 17:59:43",
+      "updated_at": "2026-11-10 09:31:04"
+    },
+    {
+      "uuid": "dd22343111747db674c785ddf407f6d0",
+      "title": "SHEET_BELA_IO_MCP",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "f3c1d943bf1c43ffae55ac8c780d44ed": 16,
+        "e117ab6a30df4f259c90fc067781937a": 2,
+        "73fdd93ed5c9430387b87845fcf3ebf9": 1,
+        "e9aef28a547e44f0bf60c307e1973d56": 3
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V_PWR,5V_PWR,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          13,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "10uF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          12,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37,R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1792091401,
+      "createTime": 1791824181,
+      "histories": [],
+      "created_at": "2026-10-12 18:56:21",
+      "updated_at": "2026-10-15 21:10:01"
+    },
+    {
+      "uuid": "60a68a2be097df8099bc39eaf7f57dd2",
+      "title": "SHEET_BELA_IO_EXTENSION",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "f3c1d943bf1c43ffae55ac8c780d44ed": 2,
+        "f66c3ba7c50a453b8c00880639d2754a": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V,5V,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "XH-3P-2.54",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "+-15V",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "2x18P-2.54",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "10P-2.54",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2x12P-2.54",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "11P-2.54",
+          1,
+          "HDR-TH_11P-P2.54-V-F-1",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "HX PM2.54-1x11P ZC",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41417323"
+          }
+        ],
+        [
+          "100nF",
+          13,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C37,C38,C39,C40,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "10uF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          5,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "IEC,POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6,UART",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "2x15P-2.54",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN_BALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "2x3P-2.54",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "LINE_OUT_BAL",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-2x10P-2.54",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "LINE_OUT_UNBALANCED",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "XH-6P-2.54",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH-10P-2.54",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "XH-5P-2.54",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10Ω",
+          4,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          8,
+          "R_DIN0207_1/4W",
+          "R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1794153929,
+      "createTime": 1791824223,
+      "histories": [],
+      "created_at": "2026-10-12 18:57:03",
+      "updated_at": "2026-11-08 17:05:29"
+    },
+    {
+      "uuid": "ef1d4b72e9581f4ceffdbd16a26ef720",
+      "puuid": "16858fc002a53f7d2877e98995829bbc",
+      "title": "PCB_BELA_V4_MAINBOARD",
+      "filename": "PCB_BELA_V4_MAINBOARD.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "6e502b30929242c0a65987f8fd3a322b": 36,
+        "b8fddb749d784eccb60a4acb65c94dfc": 18,
+        "cb6b01d7d759466397199dda8edd3024": 67,
+        "eaac37fa32d140a4b6127b412433423c": 1,
+        "62b6f1f855eb4aa6b21a307d924664bb": 2,
+        "dd7b1b048b3446ec8ba93a999fd55a17": 1,
+        "efdb3d90bef54d43b4831bdfefe90486": 1,
+        "12b4bc0f8ffc493e896c2aa1575af562": 1,
+        "9b5cd830cd3c47b2be4aa955caf45481": 1,
+        "18221cdac22546d19da3813b3a6aa286": 1,
+        "c5b39d7a134049a4a62c0c79f465b8ae": 1,
+        "ea7655c8717348b698ba9e3be13e6390": 3,
+        "6241a7d13f344e4cb9dfcd4eab0187d4": 5,
+        "d05103f941b04056b143c8cd09766bd2": 4,
+        "6644ea5df7084c6ea3e5d6d8e80fc54e": 2,
+        "0cb5fe22d59042be96f1b06aa502c4c5": 12,
+        "82cb6e897cc0465fbed5e1712c2b9d9f": 2,
+        "f284c7ac951949f9960f0c7cf78e2666": 2,
+        "2f1d96128ab94db491eae99d61bfb39c": 1,
+        "fbcca19385684059bab218e0394c18b0": 8,
+        "f2561f0fa47346d3a02d341f9e29ef9e": 8
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH-2P-2.54",
+          18,
+          "CONN-TH_2P-P2.50-XH2.54-2P",
+          "3.3V_PWR,5V_PWR,MCP1_PA0,MCP1_PA1,MCP1_PA2,MCP1_PA3,MCP1_PA4,MCP1_PA5,MCP1_PA6,MCP1_PA7,MCP1_PB0,MCP1_PB1,MCP1_PB2,MCP1_PB3,MCP1_PB4,MCP1_PB5,MCP1_PB6,MCP1_PB7",
+          {
+            "Manufacturer Part": "XH-2P-2.54",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900003929"
+          }
+        ],
+        [
+          "2.54-2X18P",
+          2,
+          "HDR-TH_36P-P2.54-V-M-R2-C18-S2.54_2",
+          "BELA_HEADER_B,BELA_HEADER_T",
+          {
+            "Manufacturer Part": "HX PZ2.54-2x18P ZZ",
+            "Manufacturer": "hanxia(韩下)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42372526"
+          }
+        ],
+        [
+          "2.54-1X10P",
+          1,
+          "HDR-TH_10P-P2.54_PM-2.54-1X10-8.5-ZZ",
+          "BELA_HEADER_T_ANALOG",
+          {
+            "Manufacturer Part": "PM-2.54-1*10-8.5-ZZ",
+            "Manufacturer": "BXCONN(宝讯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C53207414"
+          }
+        ],
+        [
+          "2.54-2X12P",
+          1,
+          "HDR-TH_KH-2.54PH180-2X12P-L11.5",
+          "BELA_IN_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X12P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630940"
+          }
+        ],
+        [
+          "2.54-2X11P",
+          1,
+          "HDR-TH_KH-2.54PH180-2X11P-L11.5",
+          "BELA_OUT_HEADER",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X11P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630939"
+          }
+        ],
+        [
+          "100 nF",
+          9,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF 63v",
+          20,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23,C24,C25,C26,C27,C28",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100nF 63v",
+          4,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C37,C38,C39,C40",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10uF",
+          1,
+          "CAPACITOR-THT-5MM-PLAST",
+          "C46",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "47uF 63v",
+          12,
+          "CAP-TH_BD5.0-P2.00-D0.5-FD",
+          "C29,C30,C31,C32,C33,C34,C35,C36,C41,C42,C43,C44",
+          {
+            "Manufacturer Part": "25V47uF CD110",
+            "Manufacturer": "HRK(鸿瑞凯电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C2960371"
+          }
+        ],
+        [
+          "1N4148",
+          8,
+          "DO-35_BD2.2-L4.0-D0.50_1N4148",
+          "D1,D2,D3,D4,D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LJ(朗捷)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C18195411"
+          }
+        ],
+        [
+          "2.54-2X8P",
+          1,
+          "HDR-TH_16P-P2.54_KH-2.54PH180-2X8P-L11.5",
+          "H1",
+          {
+            "Manufacturer Part": "KH-2.54PH180-2X8P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19630936"
+          }
+        ],
+        [
+          "A2541WV-2X3P",
+          1,
+          "HDR-TH_6P-P2.54-V-R2-C3-S2.54_A2541WV-2X3P",
+          "H2",
+          {
+            "Manufacturer Part": "A2541WV-2x3P",
+            "Manufacturer": "CJT(长江连接器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225518"
+          }
+        ],
+        [
+          "XH-4P-2.54",
+          2,
+          "HDR-TH_PZ2.54-1X4PZZ-L11.5",
+          "IEC,UART",
+          {
+            "Manufacturer Part": "PZ2.54-1x4PZZ-L11.5",
+            "Manufacturer": "SHOU HAN(首韩)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C54876669"
+          }
+        ],
+        [
+          "KH-2.54PH180-3X10P-L11.5",
+          1,
+          "HDR-TH-30P-P2.54-V-F-R3-C10-S5.08",
+          "LINE_IN",
+          {
+            "Manufacturer Part": "KH-2.54PH180-3X10P-L11.5",
+            "Manufacturer": "kinghelm(金航标)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20610257"
+          }
+        ],
+        [
+          "CD74HC4051E",
+          8,
+          "DIP-16_L20.0-W6.4-P2.54-LS7.6-BL",
+          "MUX0,MUX1,MUX2,MUX3,MUX4,MUX5,MUX6,MUX7",
+          {
+            "Manufacturer Part": "CD74HC4051E",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C205976"
+          }
+        ],
+        [
+          "WAFER-XH254Z-4AM",
+          3,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "POT_0_1_MUX6,POT_2_3_MUX6,POT_4_5_MUX6",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "ZX-XH2.54-6PZZ-GW",
+          5,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "POT_0_3_MUX4,POT_0_3_MUX5,POT_4_7_MUX4,POT_4_7_MUX5,POT_4_7_MUX7",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "XH2.54-10P",
+          4,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "POT_0_7_MUX0,POT_0_7_MUX1,POT_0_7_MUX2,POT_0_7_MUX3",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "HMT-XH2.54-ZZ5P",
+          2,
+          "CONN-TH_5P-P2.54_XH2.54-5PZZ",
+          "POT_1_3_MUX7,POT_6_7_MUX6_0_MUX7",
+          {
+            "Manufacturer Part": "HMT-XH2.54-ZZ5P",
+            "Manufacturer": "HMTCONN(华明通)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C55034873"
+          }
+        ],
+        [
+          "10kΩ",
+          21,
+          "R_DIN0207_1/4W",
+          "R1,R2,R7,R8,R11,R12,R13,R14,R17,R18,R25,R26,R29,R38,R44,R46,R47,R77,R78,R81,R82",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "6.8kΩ",
+          16,
+          "R_DIN0207_1/4W",
+          "R3,R4,R5,R6,R9,R10,R15,R16,R19,R20,R75,R76,R79,R80,R83,R84",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100kΩ",
+          12,
+          "R_DIN0207_1/4W",
+          "R21,R23,R30,R31,R32,R33,R34,R36,R39,R40,R41,R42",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100Ω",
+          12,
+          "R_DIN0207_1/4W",
+          "R22,R24,R35,R37,R67,R68,R69,R70,R71,R72,R73,R74",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3.3kΩ",
+          4,
+          "R_DIN0207_1/4W",
+          "R27,R28,R43,R45",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4,7kΩ",
+          2,
+          "R_DIN0207_1/4W",
+          "R48,R49",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "2.54*3-P=2.54MM",
+          1,
+          "CONN-TH_XH2.54-3P",
+          "U1",
+          {
+            "Manufacturer Part": "2.54*3-P=2.54mm",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900005597"
+          }
+        ],
+        [
+          "DRV134PA",
+          2,
+          "PDIP-8_L9.6-W6.4-P2.54-LS7.9-BL",
+          "U2,U13",
+          {
+            "Manufacturer Part": "DRV134PA",
+            "Manufacturer": "TI(德州仪器)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C1519993"
+          }
+        ],
+        [
+          "MCP23017-E/SP",
+          1,
+          "DIP-28_L34.6-W7.3-P2.54-LS10.2-BL",
+          "U3",
+          {
+            "Manufacturer Part": "MCP23017-E/SP",
+            "Manufacturer": "MICROCHIP(美国微芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C647352"
+          }
+        ]
+      ],
+      "updateTime": 1795020966,
+      "createTime": 1791995075,
+      "histories": [],
+      "created_at": "2026-10-14 18:24:35",
+      "updated_at": "2026-11-18 17:56:06"
+    }
+  ],
+  "sort": [
+    "862689ade82b819883e0615bdb92f96a",
+    "0c4bd3322dbf845fc4d160e4158926b7",
+    "fd3fb77cee5bb1dc559d3d740f669b8d",
+    "f2d9382b17316caf9bbb3f914485d6f9",
+    "e9d5cfdfbc6e636b000ea22b8442c0e9",
+    "dd22343111747db674c785ddf407f6d0",
+    "60a68a2be097df8099bc39eaf7f57dd2"
+  ],
+  "title": "BELA_V4_MAINBOARD",
+  "foldername": "BELA_V4_MAINBOARD",
+  "schfilename": "BELA_V4_MAINBOARD.json",
+  "schfilemtime": 1795020832047
+}

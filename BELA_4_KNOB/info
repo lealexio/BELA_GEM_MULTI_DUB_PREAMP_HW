@@ -1,0 +1,118 @@
+{
+  "uuid": "e527eecd1f68fa1784c4ea2d63f76a77",
+  "path": "Offline/BELA_4_KNOB_R",
+  "name": "BELA_4_KNOB_R",
+  "content": "",
+  "created_at": "2026-07-13 23:43:47",
+  "updated_at": "2026-08-26 16:43:57",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "d33bc50a53aa23236662ccf8cb6fe0a7",
+      "title": "SHEET_SIZE_4",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "4c506fd7266e455eae9aa1451d1ae13f": 4,
+        "71c54051c3ba454d8139acb35b90a6b5": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "ZX-XH2.54-6PZZ-GW",
+          1,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "CN1",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "10kΩ",
+          4,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K,R3_10K,R4_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1784038684,
+      "createTime": 1783979028,
+      "histories": [],
+      "created_at": "2026-07-13 23:43:48",
+      "updated_at": "2026-07-14 16:18:04"
+    },
+    {
+      "uuid": "ea9ff13b7b98add09993ad269eb16c87",
+      "puuid": "e527eecd1f68fa1784c4ea2d63f76a77",
+      "title": "PCB_BELA_4_KNOB_R",
+      "filename": "PCB_BELA_4_KNOB_R.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "6241a7d13f344e4cb9dfcd4eab0187d4": 1,
+        "51c091d01e224588b35628761285554b": 4
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "ZX-XH2.54-6PZZ-GW",
+          1,
+          "CONN-TH_6P-P2.50_ZX-XH2.54-6PZZ-GW",
+          "CN1",
+          {
+            "Manufacturer Part": "ZX-XH2.54-6PZZ-GW",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C42441533"
+          }
+        ],
+        [
+          "10kΩ",
+          4,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K,R3_10K,R4_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1787755437,
+      "createTime": 1784036814,
+      "histories": [],
+      "created_at": "2026-07-14 15:46:54",
+      "updated_at": "2026-08-26 16:43:57"
+    }
+  ],
+  "sort": [],
+  "title": "BELA_4_KNOB_R",
+  "foldername": "BELA_4_KNOB_R",
+  "schfilename": "BELA_4_KNOB_R.json",
+  "schfilemtime": 1784038684970
+}

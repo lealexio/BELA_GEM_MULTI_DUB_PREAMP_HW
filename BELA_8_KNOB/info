@@ -1,0 +1,118 @@
+{
+  "uuid": "99a8d7ee2cc37beb3b18773b912b954c",
+  "path": "Offline/BELA_8_KNOB",
+  "name": "BELA_8_KNOB",
+  "content": "",
+  "created_at": "2026-07-09 19:54:55",
+  "updated_at": "2026-08-26 16:42:09",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "81ec7a29959a568a55385b8615cedcce",
+      "title": "SHEET_SIZE_8",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "4c506fd7266e455eae9aa1451d1ae13f": 8,
+        "c864c576b07e478791d8512c1c9ead5f": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH2.54-10P",
+          1,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "CN1",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "10kΩ",
+          8,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K,R3_10K,R4_10K,R5_10K,R6_10K,R7_10K,R8_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1784038803,
+      "createTime": 1783619696,
+      "histories": [],
+      "created_at": "2026-07-09 19:54:56",
+      "updated_at": "2026-07-14 16:20:03"
+    },
+    {
+      "uuid": "623505889996957d1cff670a4b20f556",
+      "puuid": "6e025dd95ccdefb032ea47ea5ae17c58",
+      "title": "PCB_BELA_8_KNOB",
+      "filename": "PCB_BELA_8_KNOB.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "d05103f941b04056b143c8cd09766bd2": 1,
+        "51c091d01e224588b35628761285554b": 8
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "XH2.54-10P",
+          1,
+          "CONN-TH_10P-P2.54_XH2.54-10P",
+          "CN1",
+          {
+            "Manufacturer Part": "XH2.54-10P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900019295"
+          }
+        ],
+        [
+          "10kΩ",
+          8,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1,R2,R3,R4,R5,R6,R7,R8",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1787755329,
+      "createTime": 1783978702,
+      "histories": [],
+      "created_at": "2026-07-13 23:38:22",
+      "updated_at": "2026-08-26 16:42:09"
+    }
+  ],
+  "sort": [],
+  "title": "BELA_8_KNOB",
+  "foldername": "BELA_8_KNOB",
+  "schfilename": "BELA_8_KNOB.json",
+  "schfilemtime": 1784038803340
+}

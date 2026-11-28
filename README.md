@@ -1,6 +1,6 @@
-# Fulla Vibes V4 - Hardware & PCB Gerber Files
+# Fulla Vibes V4 - Hardware & PCB Files
 
-This repository contains the manufacturing production files (Gerber & drill files) for the custom PCB shield and front-panel daughterboards of the **Fulla Vibes V4** Dub sound system preamplifier.
+This repository contains both the **EasyEDA Std** source project files (schematics & PCB layouts) and the manufacturing production files (Gerber & drill `.zip` archives) for the custom PCB shield and front-panel daughterboards of the **Fulla Vibes V4** Dub sound system preamplifier.
 
 The hardware is designed to interface with the **Bela Gem Multi** and **PocketBeagle 2** platform, handling multichannel audio routing, balanced I/O conditioning, and analog potentiometer multiplexing.
 
@@ -8,15 +8,16 @@ The hardware is designed to interface with the **Bela Gem Multi** and **PocketBe
 
 ## 📁 Repository Contents
 
-Each archive corresponds to a ready-to-order Gerber package for PCB manufacturers (JLCPCB, PCBWay, Aisler, etc.):
+* **`BELA_*/` folders**: **EasyEDA Std** project directories containing the schematics and PCB source files.
+* **`gerbers/`**: Ready-to-order Gerber packages (`.zip`) for PCB manufacturers (JLCPCB, PCBWay, Aisler, etc.).
 
-| Gerber Package | Description |
-| :--- | :--- |
-| `Gerber_BELA_V4_MAINBOARD_PCB_BELA_V4_MAINBOARD_2026-11-28.zip` | **Main Carrier Shield**: Plugs directly onto the Bela Gem Multi / PocketBeagle 2. Hosts audio input conditioning, balanced/unbalanced output drivers, 8x CD74HC4051 multiplexers, and the MCP23017 I/O expander. |
-| `Gerber_BELA_8_KNOB_PCB_BELA_8_KNOB_2026-11-28.zip` | **8-Potentiometer Daughterboard**: Standard front-panel control module (EQs, dense controls) connected via JST-XH wiring. |
-| `Gerber_BELA_4_KNOB_PCB_BELA_8_KNOB_2026-11-28.zip` | **4-Potentiometer Daughterboard**: Control module for input channels and 4-way frequency bands (Sub, Bass, Mid, Top). |
-| `Gerber_BELA_3_KNOB_PCB_BELA_8_KNOB_2026-11-28.zip` | **3-Potentiometer Daughterboard**: Control module for 3-band tone controls and parametric sections. |
-| `Gerber_BELA_2_KNOB_PCB_BELA_8_KNOB_2026-11-28.zip` | **2-Potentiometer Daughterboard**: Compact module for auxiliary dub sends and siren controls. |
+| Module | EasyEDA Std Project | Gerber Package (`gerbers/`) | Description |
+| :--- | :--- | :--- | :--- |
+| **Main Carrier Shield** | `BELA_V4_MAINBOARD/` | `Gerber_BELA_V4_MAINBOARD_PCB_BELA_V4_MAINBOARD_2026-11-28.zip` | Plugs directly onto the Bela Gem Multi / PocketBeagle 2. Hosts audio input conditioning, balanced/unbalanced output drivers, 8x CD74HC4051 multiplexers, and the MCP23017 I/O expander. |
+| **8-Potentiometer Daughterboard** | `BELA_8_KNOB/` | `Gerber_BELA_8_KNOB_PCB_BELA_8_KNOB_2026-11-28.zip` | Standard front-panel control module (EQs, dense controls) connected via JST-XH wiring. |
+| **4-Potentiometer Daughterboard** | `BELA_4_KNOB/` | `Gerber_BELA_4_KNOB_R_PCB_BELA_4_KNOB_R_2026-11-28.zip` | Control module for input channels and 4-way frequency bands (Sub, Bass, Mid, Top). |
+| **3-Potentiometer Daughterboard** | `BELA_3_KNOB/` | `Gerber_BELA_3_KNOB_PCB_BELA_3_KNOB_2026-11-28.zip` | Control module for 3-band tone controls and parametric sections. |
+| **2-Potentiometer Daughterboard** | `BELA_2_KNOB/` | `Gerber_BELA_2_KNOB_PCB_BELA_2_KNOB_2026-11-28.zip` | Compact module for auxiliary dub sends and siren controls. |
 
 ---
 

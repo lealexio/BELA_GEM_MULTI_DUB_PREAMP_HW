@@ -1,0 +1,118 @@
+{
+  "uuid": "bda2026b9203573abd1940dcba6e6ed3",
+  "path": "Offline/BELA_2_KNOB",
+  "name": "BELA_2_KNOB",
+  "content": "",
+  "created_at": "2026-07-13 11:26:42",
+  "updated_at": "2026-08-26 16:42:49",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "be315f47e8a6daa213af4fdbde8a10a1",
+      "title": "SHEET_SIZE_2",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "4c506fd7266e455eae9aa1451d1ae13f": 2,
+        "baa3fa3339ea4ebe8f10b337b5e02840": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "WAFER-XH254Z-4AM",
+          1,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "CN2",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "10kΩ",
+          2,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1784038681,
+      "createTime": 1783934802,
+      "histories": [],
+      "created_at": "2026-07-13 11:26:42",
+      "updated_at": "2026-07-14 16:18:01"
+    },
+    {
+      "uuid": "0589bb5d31299c5b0d0f4bf74cd5545e",
+      "puuid": "bda2026b9203573abd1940dcba6e6ed3",
+      "title": "PCB_BELA_2_KNOB",
+      "filename": "PCB_BELA_2_KNOB.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "ea7655c8717348b698ba9e3be13e6390": 1,
+        "51c091d01e224588b35628761285554b": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "WAFER-XH254Z-4AM",
+          1,
+          "CONN-TH_WAFER-XH2.54-4PZZ-H62",
+          "CN2",
+          {
+            "Manufacturer Part": "WAFER-XH254Z-4AM",
+            "Manufacturer": "HANBO(汉博)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22751824"
+          }
+        ],
+        [
+          "10kΩ",
+          2,
+          "RES-ADJ-TH_PDB181-K420K-XXXB",
+          "R1_10K,R2_10K",
+          {
+            "Manufacturer Part": "PDB181-K220K-103B",
+            "Manufacturer": "BOURNS",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6357162"
+          }
+        ]
+      ],
+      "updateTime": 1787755369,
+      "createTime": 1784037294,
+      "histories": [],
+      "created_at": "2026-07-14 15:54:54",
+      "updated_at": "2026-08-26 16:42:49"
+    }
+  ],
+  "sort": [],
+  "title": "BELA_2_KNOB",
+  "foldername": "BELA_2_KNOB",
+  "schfilename": "BELA_2_KNOB.json",
+  "schfilemtime": 1784038681292
+}
