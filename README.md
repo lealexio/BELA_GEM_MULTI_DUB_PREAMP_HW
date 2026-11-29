@@ -55,7 +55,7 @@ For standard fabrication, upload the `.zip` archives directly to your manufactur
 | 1N4148-TAP | Switching diode | THT | D1, D2, D3, D4, D5, D6, D7, D8 | 8mm | 8 |
 
 > **Note:** For main capacitors, please use at least 63V to protect against 48V phantom power.
-
+[TME cart](https://www.tme.eu/fr/favourites/f82105664771d5f0275a01db5f2d6e6b194b6fc1)
 ---
 
 ## 📄 License & Attribution
